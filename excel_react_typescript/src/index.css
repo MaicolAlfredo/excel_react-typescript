@@ -1,0 +1,97 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+/* Estilos BEM para la celda (Block: cell) */
+.cell {
+  width: 75px; /* Puedes ajustar el tamaño */
+  height: 25px; /* Puedes ajustar el tamaño */
+  border: 1px solid #ccc;
+  box-sizing: border-box; /* Importante para que el borde no aumente el tamaño */
+  overflow: hidden;
+  padding: 0 4px;
+  /* Aquí puedes añadir estilos para el texto, fondo, etc. */
+}
+
+/* Estilos para los elementos de tabla */
+table {
+  border-collapse: collapse; /* Elimina el espacio entre bordes de celda */
+  width: auto; /* Ajusta el ancho según el contenido o define uno fijo */
+}
+
+th,
+td {
+  padding: 0; /* Eliminamos el padding por defecto de th/td para controlarlo con nuestra clase .cell */
+}
+
+/* Estilos BEM para la fila (Block: row) */
+
+/* Estilos BEM para el encabezado de fila (Element: row__header) */
+.row__header {
+  font-weight: bold; /* Texto en negrita para el encabezado */
+  background-color: #f2f2f2; /* Fondo gris claro */
+  text-align: center; /* Centrar el texto horizontalmente */
+  vertical-align: middle; /* Centrar el texto verticalmente */
+  width: 30px; /* Ancho fijo para el encabezado de fila */
+  border: 1px solid #ccc; /* Borde similar al de las celdas */
+  box-sizing: border-box;
+  padding: 0 4px;
+}
+
+/* Estilos BEM para la tabla principal (Block: spreadsheet) - Opcional, podemos aplicarlos al elemento <table> */
+.spreadsheet {
+  border-collapse: collapse;
+  /* width: 100%; O define un ancho fijo */
+}
+
+/* Estilos BEM para la fila de encabezados (Element: spreadsheet__header-row) */
+
+/* Estilos BEM para el encabezado de esquina (Element: spreadsheet__corner-header) */
+.spreadsheet__corner-header {
+  /* Estos estilos son similares a row__header, pero aseguran consistencia en la esquina */
+  font-weight: bold;
+  background-color: #f2f2f2;
+  text-align: center;
+  vertical-align: middle;
+  width: 30px; /* Debe coincidir con el ancho del row__header */
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  padding: 0 4px;
+}
+
+/* Estilos BEM para los encabezados de columna (Element: spreadsheet__column-header) */
+.spreadsheet__column-header {
+  font-weight: bold;
+  background-color: #f2f2f2;
+  text-align: center;
+  vertical-align: middle;
+  /* El ancho puede ser auto o definido para coincidir con las celdas de datos */
+  width: 50px; /* Coincide con el ancho de .cell */
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  padding: 0 4px;
+}
